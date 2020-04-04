@@ -1,0 +1,1 @@
+Chapter 1 will cover Chapters 1 and 2 of the HMC curriculum and introduce Python and Recursion
